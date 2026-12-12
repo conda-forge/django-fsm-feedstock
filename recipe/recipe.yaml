@@ -2,11 +2,10 @@
 schema_version: 1
 
 context:
-  name: django-fsm
   version: "5.0.2"
 
 package:
-  name: ${{ name|lower }}
+  name: django-fsm
   version: ${{ version }}
 
 source:
@@ -32,7 +31,9 @@ tests:
       imports:
         - django_fsm
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 about:
   license: MIT
   license_file: LICENSE
