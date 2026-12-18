@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "5.1.0"
+  version: "5.1.2"
 
 package:
   name: django-fsm
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/django-fsm/django_fsm-${{ version }}.tar.gz
-  sha256: 3eb6e7cf1af1b1a161724d11addd7e069920c7e0b5e12666446fde666eed8410
+  sha256: d2eb83ed991dd88e20c39c1a3fbf5938688f9e0c47c694c7ce1009eb713aca41
 
 build:
   number: 0
